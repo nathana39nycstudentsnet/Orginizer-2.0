@@ -1,6 +1,4 @@
-organizer/
- ├─ index.html
- ├─ tasks.html
- ├─ style.css
- ├─ script.js
- └─ images/
+index.html
+style.css
+script.js
+images/
